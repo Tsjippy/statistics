@@ -7,8 +7,8 @@ namespace TSJIPPY\STATISTICS;
  * Description:          This plugin stores page visits per user in the db and makes them visible on the page depending on the users role
  * Version:              10.7.9
  * Author:               Ewald Harmsen
- * AuthorURI:            harmseninnigeria.nl
- * Requires at least:    6.3
+ * AuthorURI:            harmsenopmissie.nl
+ * Requires at least:    7.0
  * Requires PHP:         8.3
  * Plugin URI:           https://github.com/Tsjippy/statistics
  * Tested:               7.2

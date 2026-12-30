@@ -4,12 +4,17 @@
 ### Added
 
 ### Changed
-- author uri
-- js update
 
 ### Fixed
 
 ### Updated
+
+## [10.8.1] - 2026-12-30
+
+
+### Changed
+- author uri
+- js update
 
 ## [10.7.9] - 2026-12-29
 
